@@ -22,7 +22,7 @@
   "dependencies": {
     "@companieshouse/api-sdk-node": "^2.0.370",
     "@companieshouse/ch-node-utils": "^2.1.13",
-    "@companieshouse/node-session-handler": "^5.2.8",
+    "@companieshouse/node-session-handler": "^5.2.24",
     "@companieshouse/structured-logging-node": "^2.0.6",
     "@companieshouse/web-security-node": "^4.4.14",
     "@opentelemetry/api": "^1.9.1",
@@ -111,6 +111,8 @@
     "chokidar": "4.0.3",
     "braces": "3.0.3",
     "micromatch": "4.0.8",
-    "decode-uri-component": "0.6.0"
+    "decode-uri-component": "0.6.0",
+    "i18next": "^26.3.4",
+    "node-forge": "1.4.4"
   }
 }
